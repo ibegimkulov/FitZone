@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone - Ваша фитнес студия</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-dumbbell"></i>
+                <span>fitZone</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#programs">Программы</a></li>
+                <li><a href="#trainers">Тренеры</a></li>
+                <li><a href="#chedule">Расписание</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Достигни своих <span class="highlight">целей</span><br>
+                в фитнесе
+            </h1>
+            <p class="hero-description">
+                Присоединяйтесь к FitZone и начните свой путь к здоровому образу жизни. 
+                Персональные тренировки, групповые занятия и современное оборудование ждут вас.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Начать сейчас</button>
+                <button class="btn btn-secondary">Узнать больше</button>
+            </div> 
+        </div>
+        <div class="hero-image">
+            <div class="hero-card">
+                <div class="card-content">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Довольных клиентов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Программ тренировок</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Опытных тренировок</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши программы</h2>
+                <p>Выберите программу, которая подходит именно вам</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-weight-hanging"></i>
+                    </div>
+                    <h3>Силовые тренировки</h3>
+                    <p>Развивайте мышечную силу и выносливость с помощью персональных программ силовых тренировок.</p>
+                    <ul>
+                        <li>Персональный тренер</li>
+                        <li>Современное оборудование</li>
+                        <li>Индивидуальный план</li>
+                    </ul>
+                    <div class="program-price">от 2500₽/месяц</div>
+                    <button class="btn btn-outline">Выбрать</button>
+                </div>
+
+                <div class="program-card featured">
+                    <div class="program-badge">Популярно</div>
+                    <div class="program-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Кардио тренировки</h3>
+                    <p>Сжигайте калории и улучшайте сердечно-сосудистую систему с нашими кардио программами.</p>
+                    <ul>
+                        <li>Групповые занятия</li>
+                        <li>Разнообразные упражнения</li>
+                        <li>Мотивирующая атмосфера</li>
+                    </ul>
+                    <div class="program-price">от 1800₽/месяц</div>
+                    <button class="btn btn-primary">Выбрать</button>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Йога и растяжка</h3>
+                    <p>Найдите гармонию тела и духа с нашими программами йоги и растяжки для всех уровней.</p>
+                    <ul>
+                        <li>Разные уровни сложности</li>
+                        <li>Медитативные практики</li>
+                        <li>Утренние и вечерние занятия</li>
+                    </ul>
+                    <div class="program-price">от 1500₽/месяц</div>
+                    <button class="btn btn-outline">Выбрать</button>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Функциональный тренинг</h3>
+                    <p>Улучшайте координацию, баланс и общую физическую подготовку с функциональными упражнениями.</p>
+                    <ul>
+                        <li>Комплексные движения</li>
+                        <li>Улучшение баланса</li>
+                        <li>Повседневная применимость</li>
+                    </ul>
+                    <div class="program-price">от 2200₽/месяц</div>
+                    <button class="btn btn-outline">Выбрать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trainers" class="trainers">
+        <div class="container">
+            <div class="section-header">
+                <h3>Наши тренеры</h3>
+                <p>Профессиональные тренеры с многолетним опытом</p>
+            </div>
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="trainer-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Алексей Петров</h3>
+                        <p class="trainer-specialty">Силовые тренировки</p>
+                        <p class="trainer-experience">8 лет опыта</p>
+                        <div class="trainer-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="trainer-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Мария Соколова</h3>
+                        <p class="trainer-specialty">Йога и растяжка</p>
+                        <p class="trainer-experience">5 лет опыта</p>
+                        <div class="trainer-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="trainer-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Дмитрий Козлов</h3>
+                        <p class="trainer-specialty">Кардио тренировки</p>
+                        <p class="trainer-experience">10 лет опыта</p>
+                        <div class="trainer-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2>Расписание занятий</h2>
+                <p>Планируйте свои тренировки заранее</p>
+            </div>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" data-day="monday">Понедельник</button>
+                <button class="tab-btn" data-day="tuesday">Вторник</button>
+                <button class="tab-btn" data-day="wednesday">Среда</button>
+                <button class="tab-btn" data-day="thursday">Четверг</button>
+                <button class="tab-btn" data-day="friday">Пятница</button>
+                <button class="tab-btn" data-day="weekend">Выходные</button>
+            </div>
+            <div class="schedule-content">
+                <div class="schedule-day active" id="monday">
+                    <div class="schedule-item">
+                        <div class="time">06:00 - 07:00</div>
+                        <div class="class-info">
+                            <h4>Утренняя йога</h4>
+                            <p>Мария Соколова</p>
+                        </div>
+                        <div class="class-type">Йога</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="time">07:00 - 08:00</div>
+                        <div class="class-info">
+                            <h4>Кардио бурст</h4>
+                            <p>Дмитрий Козлов</p>
+                        </div>
+                        <div class="class-type">Кардио</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="time">18:00 - 19:00</div>
+                        <div class="class-info">
+                            <h4>Силовая тренировка</h4>
+                            <p>Алексей Петров</p>
+                        </div>
+                        <div class="class-type">Силовые</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="time">19:00 - 20:00</div>
+                        <div class="class-info">
+                            <h4>Функциональный тренинг</h4>
+                            <p>Алексей Петров</p>
+                        </div>
+                        <div class="class-type">>Функциональные</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Свяжитесь с нами</h2>
+                    <p>Готовы начать свой фитнес-путь? Свяжитесь с нами прямо сейчас!</p>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>ул. Фитнес, д. 123, Москва</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (999) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@fitzone.ru</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Сообщение" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>FitZone</span>
+                    </div>
+                    <p>Ваша фитнес студия для достижения всех целей</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#programs">Программы</a></li>
+                        <li><a href="#trainers">Тренеры</a></li>
+                        <li><a href="#schedule">Расписание</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FitZone. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
